@@ -1,0 +1,72 @@
+# ---- Dataset ----
+/dataset/
+/datasets/
+/BR-Gen/dataset/
+/BR-Gen/datasets/
+
+# ---- Dataset splits ----
+/BR-Gen/dataset_jsons/
+
+# ---- Slurm files ----
+*.sbatch
+*.slurm
+slurm/
+slurm-*
+
+# ---- Logs ----
+logs/
+*.log
+*.out
+*.err
+*tfevents*
+wandb/
+
+# ---- Checkpoints, weights and run outputs ----
+outputs/
+ckpt/
+checkpoints/
+checkpoint-*
+pretrained/
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.onnx
+
+# ---- Notes and reports ----
+/files/
+
+# ---- Archives and reference papers ----
+*.zip
+*.z[0-9][0-9]
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+*.pdf
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# ---- Secrets ----
+.env
+.env.*
+kaggle.json
+
+# ---- Caches, editor and OS files ----
+.cache/
+.claude/
+.github/modernize/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
